@@ -38,7 +38,6 @@ Public Class Form1
 
         Dim sortedNumbers = fileNumbers.OrderBy(Function(n) n).ToList()
 
-
         lstNumbers.Items.Clear()
         For Each n In sortedNumbers
             lstNumbers.Items.Add(n)
